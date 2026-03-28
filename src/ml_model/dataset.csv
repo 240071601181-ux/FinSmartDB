@@ -1,0 +1,11 @@
+income,age,loan_amount,employment,credit_score,risk
+5000,25,20000,employed,700,Low
+3000,30,15000,employed,650,Medium
+4000,28,25000,self-employed,720,Low
+2000,35,10000,unemployed,600,High
+6000,40,30000,employed,750,Low
+3500,22,12000,employed,580,High
+4500,29,22000,self-employed,690,Medium
+2500,33,8000,unemployed,620,High
+5500,27,18000,employed,730,Low
+1500,31,5000,unemployed,550,High
